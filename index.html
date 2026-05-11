@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Election Voting System | Login</title>
+  <meta name="description" content="Official Indian Election Voting System - Secure Digital Voting Portal" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="login-page">
+
+  <!-- Animated Background -->
+  <div class="bg-animated">
+    <div class="tricolor-stripe orange-stripe"></div>
+    <div class="tricolor-stripe white-stripe"></div>
+    <div class="tricolor-stripe green-stripe"></div>
+    <div class="particles" id="particles"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="emblem-wrap">
+        <div class="emblem-circle">
+          <div class="ashoka-chakra">
+            <div class="chakra-hub"></div>
+            <div class="chakra-spokes" id="chakraSpokes"></div>
+          </div>
+        </div>
+      </div>
+      <div class="header-text">
+        <h1 class="header-title">भारत निर्वाचन आयोग</h1>
+        <p class="header-subtitle">Election Commission of India</p>
+        <p class="header-tagline">Secure Digital Voting Portal — 2026</p>
+      </div>
+      <div class="eci-badge">
+        <span class="eci-text">ECI</span>
+        <span class="verified-text">✓ Verified</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Login Card -->
+  <main class="main-content">
+    <div class="login-card glass-card">
+      <div class="card-header-band">
+        <div class="band orange-band"></div>
+        <div class="band white-band">
+          <span class="card-title">🗳️ Voter Login</span>
+        </div>
+        <div class="band green-band"></div>
+      </div>
+
+      <form id="loginForm" class="login-form" novalidate>
+
+        <!-- Voter ID -->
+        <div class="form-group" id="fgVoterId">
+          <label for="voterId" class="form-label">
+            <span class="label-icon">🪪</span>
+            Voter ID (EPIC Number)
+          </label>
+          <input type="text" id="voterId" name="voterId" class="form-input" placeholder="e.g. ABC1234567" maxlength="10"
+            autocomplete="on" required />
+          <span class="input-hint">Enter your 10-character EPIC Number</span>
+          <span class="error-msg" id="errVoterId"></span>
+        </div>
+
+        <!-- Full Name -->
+        <div class="form-group" id="fgName">
+          <label for="voterName" class="form-label">
+            <span class="label-icon">👤</span>
+            Full Name (as on Voter Card)
+          </label>
+          <input type="text" id="voterName" name="voterName" class="form-input" placeholder="Enter your full name"
+            required />
+          <span class="error-msg" id="errName"></span>
+        </div>
+
+        <!-- Date of Birth -->
+        <div class="form-group" id="fgDob">
+          <label for="voterDob" class="form-label">
+            <span class="label-icon">📅</span>
+            Date of Birth
+          </label>
+          <input type="date" id="voterDob" name="voterDob" class="form-input" required />
+          <span class="error-msg" id="errDob"></span>
+        </div>
+
+        <!-- Mobile Number -->
+        <div class="form-group" id="fgMobile">
+          <label for="voterMobile" class="form-label">
+            <span class="label-icon">📱</span>
+            Registered Mobile Number
+          </label>
+          <input type="tel" id="voterMobile" name="voterMobile" class="form-input" placeholder="10-digit mobile number"
+            maxlength="10" required />
+          <span class="error-msg" id="errMobile"></span>
+        </div>
+
+        <!-- Voter Photo Upload -->
+        <div class="form-group" id="fgPhoto">
+          <label class="form-label">
+            <span class="label-icon">📷</span>
+            Upload Voter Photo (Live Selfie / ID Photo)
+          </label>
+          <div class="photo-upload-wrap" id="photoDropZone">
+            <input type="file" id="voterPhoto" name="voterPhoto" accept="image/*" class="photo-input" required />
+            <div class="photo-placeholder" id="photoPlaceholder">
+              <div class="upload-icon">📸</div>
+              <p class="upload-text">Click or drag to upload your photo</p>
+              <p class="upload-sub">JPG, PNG — Max 5MB</p>
+            </div>
+            <img id="photoPreview" class="photo-preview hidden" alt="Voter Photo Preview" />
+          </div>
+          <span class="error-msg" id="errPhoto"></span>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="btn-login" id="loginBtn">
+          <span class="btn-text">Verify & Proceed to Vote</span>
+          <span class="btn-icon">→</span>
+        </button>
+
+        <p class="secure-note">🔒 SSL Encrypted · Aadhaar Verified · ECI Certified</p>
+      </form>
+    </div>
+
+    <!-- Info Tiles -->
+    <div class="info-tiles">
+      <div class="info-tile">
+        <div class="tile-icon">🗓️</div>
+        <div class="tile-text">
+          <strong>Election Date</strong>
+          <span>19 April 2024</span>
+        </div>
+      </div>
+      <div class="info-tile">
+        <div class="tile-icon">⏰</div>
+        <div class="tile-text">
+          <strong>Voting Hours</strong>
+          <span>7:00 AM – 6:00 PM</span>
+        </div>
+      </div>
+      <div class="info-tile">
+        <div class="tile-icon">📞</div>
+        <div class="tile-text">
+          <strong>Helpline</strong>
+          <span>1950 (Toll Free)</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2024 Election Commission of India · All rights reserved · <strong>1950</strong> National Voter Helpline</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

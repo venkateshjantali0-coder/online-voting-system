@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cast Your Vote | Indian Election System</title>
+  <meta name="description" content="Cast your vote securely in Indian General Election 2024" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="vote-page">
+
+  <div class="bg-animated">
+    <div class="tricolor-stripe orange-stripe"></div>
+    <div class="tricolor-stripe white-stripe"></div>
+    <div class="tricolor-stripe green-stripe"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="emblem-wrap">
+        <div class="emblem-circle">
+          <div class="ashoka-chakra">
+            <div class="chakra-hub"></div>
+            <div class="chakra-spokes" id="chakraSpokes"></div>
+          </div>
+        </div>
+      </div>
+      <div class="header-text">
+        <h1 class="header-title">भारत निर्वाचन आयोग</h1>
+        <p class="header-subtitle">Election Commission of India</p>
+        <p class="header-tagline">Lok Sabha General Election — 2026</p>
+      </div>
+      <div class="voter-badge" id="voterBadge">
+        <span class="badge-label">Voter</span>
+        <span class="badge-name" id="badgeVoterName">Loading...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content vote-main">
+
+    <!-- Voter Info Strip -->
+    <div class="voter-info-strip glass-card" id="voterInfoStrip">
+      <div class="voter-photo-wrap">
+        <img id="voterPhotoDisplay" class="voter-photo-img" src="" alt="Voter Photo" />
+        <div class="verified-stamp">✓ Verified</div>
+      </div>
+      <div class="voter-details">
+        <div class="voter-detail-item">
+          <span class="detail-label">Voter Name</span>
+          <span class="detail-value" id="dispName">—</span>
+        </div>
+        <div class="voter-detail-item">
+          <span class="detail-label">EPIC No.</span>
+          <span class="detail-value epic" id="dispEpic">—</span>
+        </div>
+        <div class="voter-detail-item">
+          <span class="detail-label">Constituency</span>
+          <span class="detail-value" id="dispConstituency">Bangalore North – 022</span>
+        </div>
+        <div class="voter-detail-item">
+          <span class="detail-label">Polling Booth</span>
+          <span class="detail-value">Govt. Higher Secondary School, Hall No. 4</span>
+        </div>
+      </div>
+      <div class="vote-status-badge">
+        <div class="status-dot pulsing"></div>
+        <span>Voting In Progress</span>
+      </div>
+    </div>
+
+    <!-- Candidates Section -->
+    <section class="candidates-section">
+      <div class="section-header">
+        <div class="section-divider orange-div"></div>
+        <h2 class="section-title">🗳️ Select Your Candidate</h2>
+        <div class="section-divider green-div"></div>
+      </div>
+      <p class="section-sub">BAGALAKOT DIST MUDHOL— Lok Sabha 2026 — Choose ONE candidate</p>
+
+      <div class="candidates-grid" id="candidatesGrid">
+
+        <!-- Candidate 1 -->
+        <label class="candidate-card" for="cand1">
+          <input type="radio" name="candidate" id="cand1" value="1" class="cand-radio" />
+          <div class="cand-inner">
+            <div class="party-symbol-wrap">
+              <div class="party-symbol lotus">🪷</div>
+            </div>
+            <div class="cand-info">
+              <h3 class="cand-name">Shri </h3>
+              <p class="cand-party">Bharatiya Janata Party (BJP)</p>
+              <p class="cand-serial">Candidate No. 1</p>
+              <div class="cand-meta">
+                <span class="meta-item">🎓 M L A BAGALAKOT</span>
+                <span class="meta-item">📍 BAGALAKOT DIST MUDHOL—</span>
+              </div>
+            </div>
+            <div class="cand-avatar bjp-avatar">NK</div>
+            <div class="select-indicator">
+              <div class="select-ring"></div>
+              <div class="select-dot"></div>
+            </div>
+          </div>
+        </label>
+
+        <!-- Candidate 2 -->
+        <label class="candidate-card" for="cand2">
+          <input type="radio" name="candidate" id="cand2" value="2" class="cand-radio" />
+          <div class="cand-inner">
+            <div class="party-symbol-wrap">
+              <div class="party-symbol hand">✋</div>
+            </div>
+            <div class="cand-info">
+              <h3 class="cand-name">Smt. Priya Sharma</h3>
+              <p class="cand-party">Indian National Congress (INC)</p>
+              <p class="cand-serial">Candidate No. 2</p>
+              <div class="cand-meta">
+                <span class="meta-item">🎓 LLB, Delhi Univ.</span>
+                <span class="meta-item">📍 Bangalore North</span>
+              </div>
+            </div>
+            <div class="cand-avatar inc-avatar">PS</div>
+            <div class="select-indicator">
+              <div class="select-ring"></div>
+              <div class="select-dot"></div>
+            </div>
+          </div>
+        </label>
+
+        <!-- Candidate 3 -->
+        <label class="candidate-card" for="cand3">
+          <input type="radio" name="candidate" id="cand3" value="3" class="cand-radio" />
+          <div class="cand-inner">
+            <div class="party-symbol-wrap">
+              <div class="party-symbol cycle">🚲</div>
+            </div>
+            <div class="cand-info">
+              <h3 class="cand-name">Shri Ramesh Yadav</h3>
+              <p class="cand-party">Samajwadi Party (SP)</p>
+              <p class="cand-serial">Candidate No. 3</p>
+              <div class="cand-meta">
+                <span class="meta-item">🎓 B.Com, Lucknow</span>
+                <span class="meta-item">📍 Bangalore North</span>
+              </div>
+            </div>
+            <div class="cand-avatar sp-avatar">RY</div>
+            <div class="select-indicator">
+              <div class="select-ring"></div>
+              <div class="select-dot"></div>
+            </div>
+          </div>
+        </label>
+
+        <!-- Candidate 4 -->
+        <label class="candidate-card" for="cand4">
+          <input type="radio" name="candidate" id="cand4" value="4" class="cand-radio" />
+          <div class="cand-inner">
+            <div class="party-symbol-wrap">
+              <div class="party-symbol elephant">🐘</div>
+            </div>
+            <div class="cand-info">
+              <h3 class="cand-name">Smt. Anjali Devi</h3>
+              <p class="cand-party">Bahujan Samaj Party (BSP)</p>
+              <p class="cand-serial">Candidate No. 4</p>
+              <div class="cand-meta">
+                <span class="meta-item">🎓 M.Sc. Sociology</span>
+                <span class="meta-item">📍 Bangalore North</span>
+              </div>
+            </div>
+            <div class="cand-avatar bsp-avatar">AD</div>
+            <div class="select-indicator">
+              <div class="select-ring"></div>
+              <div class="select-dot"></div>
+            </div>
+          </div>
+        </label>
+
+        <!-- Candidate 5 - NOTA -->
+        <label class="candidate-card nota-card" for="cand5">
+          <input type="radio" name="candidate" id="cand5" value="5" class="cand-radio" />
+          <div class="cand-inner">
+            <div class="party-symbol-wrap">
+              <div class="party-symbol nota">🚫</div>
+            </div>
+            <div class="cand-info">
+              <h3 class="cand-name">NOTA</h3>
+              <p class="cand-party">None of the Above</p>
+              <p class="cand-serial">Option No. 5</p>
+              <div class="cand-meta">
+                <span class="meta-item">Your right to reject</span>
+              </div>
+            </div>
+            <div class="cand-avatar nota-avatar">✗</div>
+            <div class="select-indicator">
+              <div class="select-ring"></div>
+              <div class="select-dot"></div>
+            </div>
+          </div>
+        </label>
+
+      </div><!-- end candidates-grid -->
+    </section>
+
+    <!-- Cast Vote Button -->
+    <div class="vote-action-wrap">
+      <div class="selected-preview" id="selectedPreview">
+        <span class="preview-text">No candidate selected yet</span>
+      </div>
+      <button class="btn-cast-vote" id="castVoteBtn" disabled>
+        <span class="evm-icon">🖲️</span>
+        <span class="btn-text">Cast Your Vote</span>
+      </button>
+      <p class="vote-warning">⚠️ Your vote cannot be changed once submitted</p>
+    </div>
+
+  </main>
+
+  <!-- Confirmation Modal -->
+  <div class="modal-overlay" id="confirmModal">
+    <div class="modal-box glass-card">
+      <div class="modal-header">
+        <div class="modal-icon">🤔</div>
+        <h2 class="modal-title">Confirm Your Vote</h2>
+      </div>
+      <p class="modal-body" id="modalBodyText">Are you sure you want to vote for <strong id="modalCandName"></strong>?
+      </p>
+      <div class="modal-actions">
+        <button class="btn-cancel" id="cancelVoteBtn">Cancel</button>
+        <button class="btn-confirm" id="confirmVoteBtn">Yes, Cast My Vote</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Modal / SMS Message -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-box success-modal glass-card">
+      <div class="success-animation">
+        <div class="checkmark-circle">
+          <div class="checkmark">✓</div>
+        </div>
+        <div class="confetti-wrap" id="confettiWrap"></div>
+      </div>
+
+      <div class="sms-phone-wrap">
+        <div class="sms-phone">
+          <div class="sms-phone-top">
+            <div class="sms-notch"></div>
+          </div>
+          <div class="sms-screen">
+            <div class="sms-header">
+              📩 SMS — 1950-ECI
+            </div>
+            <div class="sms-message" id="smsMessageBox">
+              <p class="sms-text" id="smsText"></p>
+              <span class="sms-time" id="smsTime"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="success-details">
+        <h2 class="success-title">✅ Vote Successfully Casted!</h2>
+        <p class="success-subtitle" id="successVoterName"></p>
+        <div class="receipt-box">
+          <div class="receipt-row">
+            <span>Voter ID</span><strong id="rcptVoterId"></strong>
+          </div>
+          <div class="receipt-row">
+            <span>Voted For</span><strong id="rcptCandidate"></strong>
+          </div>
+          <div class="receipt-row">
+            <span>Date & Time</span><strong id="rcptDateTime"></strong>
+          </div>
+          <div class="receipt-row">
+            <span>Reference No.</span><strong id="rcptRef"></strong>
+          </div>
+        </div>
+        <p class="jai-hind">🇮🇳 जय हिन्द! Jai Hind! 🇮🇳</p>
+        <button class="btn-done" id="doneBtn">Done (Close)</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2024 Election Commission of India · All rights reserved · <strong>1950</strong> National Voter Helpline</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
